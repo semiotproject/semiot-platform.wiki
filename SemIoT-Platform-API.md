@@ -14,7 +14,7 @@ To retrieve the API documentation powered by Hydra, two HTTP requests should be 
   },
   "@id": "http://semiot.platform/api/doc",
   "@type": "hydra:ApiDocumentation",
-  "hydra:entrypoint": "[...]/api/"
+  "hydra:entrypoint": "http://semiot.platform/api/"
 }
 ```
 
