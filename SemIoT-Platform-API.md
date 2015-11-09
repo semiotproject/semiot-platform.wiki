@@ -30,6 +30,6 @@ The `hydra:ApiDocumentation` points to `vocab:Entrypoint` with `hydra:endpoint`.
   },
   "@id": "http://semiot.platform/api",
   "@type": "vocab:EntryPoint",
-  "vocab:EntryPoint/systems": "http://semiot.platform/api/systems"
+  "vocab:EntryPoint/systems": "http://semiot.platform/api/systems/list"
 }
 ```
