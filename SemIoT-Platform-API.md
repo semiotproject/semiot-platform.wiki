@@ -33,3 +33,22 @@ The `hydra:ApiDocumentation` points to `vocab:Entrypoint` with `hydra:endpoint`.
   "vocab:EntryPoint/systems": "http://semiot.platform/api/systems/list"
 }
 ```
+
+# Requirements
+
+The user should be able to ...
+* get the list of systems
+* get the list of sensors
+* subscribe to observations from a particular system
+* ... sensor
+* query the last observation of a particular system
+* ... sensor
+* query all observations of a particular system...
+    * with given date and time range
+    * property
+* query all observations of a particular sensor...
+    * with given date and time range
+    * property
+* execute SPARQL queries
+* execute Triple Pattern Fragments queries
+    * ... with geo-coordinates (?)
