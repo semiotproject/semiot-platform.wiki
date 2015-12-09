@@ -4,15 +4,15 @@
 
 On a request issued with `text/html` accept header you get HTML of a single-page web application. In the rest of the cases you get response in JSON-LD describing the [entrypoint](#vocabentrypoint) of the API.
 
-## `/config`
+## `^/config$`
 
 This path serves HTML pages providing a single-page web application for configuring the platform. Such as domain name, drivers, etc.
 
-## `/config/.+`
+## `^/config/.+`
 
 The matching paths serve an API for managing ((un)install,configure, etc.) drivers and platform-specific settings. 
 
-## `/.+`
+## `^/.+`
 
 The other paths doesn't have any special meaning.
 
