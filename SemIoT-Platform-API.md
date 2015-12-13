@@ -1,8 +1,8 @@
 # Description of API
 
 > NOTE:
-> * The names of the sections are named according to the classes and properties defined by Hydra vocabulary (`hydra`) and others. The `vocab` prefix refers to `http://semiot.platform/api/vocab#` describing concepts defined by SemIoT Platform.
-> * Hereafter `http://semiot.platform` will be used instead of the real URL of SemIoT Platform.
+> * The names of the sections are named according to the classes and properties defined by Hydra vocabulary (`hydra`) and others. The `vocab` prefix refers to `http://localhost/doc#` describing concepts defined by SemIoT Platform.
+> * Hereafter `http://localhost` will be used instead of the real URL of SemIoT Platform.
 
 ## hydra:ApiDocumentation
 
@@ -12,11 +12,13 @@ To retrieve the API documentation powered by Hydra, two HTTP requests should be 
 {
   "@context": {
     "hydra": "http://www.w3.org/ns/hydra/core#",
-    "vocab": "http://semiot.platform/api/vocab#"
+    "vocab": "http://localhost/doc#"
   },
-  "@id": "http://semiot.platform/api/doc",
+  "@id": "http://localhost/doc",
   "@type": "hydra:ApiDocumentation",
-  "hydra:entrypoint": "http://semiot.platform/api/"
+  "hydra:entrypoint": "http://localhost/"
+
+  ...
 }
 ```
 
@@ -28,11 +30,11 @@ The `hydra:ApiDocumentation` points to `vocab:Entrypoint` with `hydra:endpoint`.
 {
   "@context": {
     "hydra": "http://www.w3.org/ns/hydra/core#",
-    "vocab": "http://semiot.platform/api/vocab#"
+    "vocab": "http://localhost/doc#"
   },
-  "@id": "http://semiot.platform/api",
+  "@id": "http://localhost",
   "@type": "vocab:EntryPoint",
-  "vocab:EntryPoint/systems": "http://semiot.platform/api/systems/list"
+  "vocab:EntryPoint/systems": "http://localhost/systems"
 }
 ```
 
