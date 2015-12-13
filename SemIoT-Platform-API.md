@@ -16,9 +16,10 @@ To retrieve the API documentation powered by Hydra, two HTTP requests should be 
   },
   "@id": "http://localhost/doc",
   "@type": "hydra:ApiDocumentation",
-  "hydra:entrypoint": "http://localhost/"
-
-  ...
+  "hydra:entrypoint": "http://localhost/",
+  "hydra:supportedClass" : [
+    #definitions of classes supported by the API
+  ]
 }
 ```
 
