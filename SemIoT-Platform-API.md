@@ -35,7 +35,8 @@ The `hydra:ApiDocumentation` points to `vocab:Entrypoint` with `hydra:endpoint`.
   },
   "@id": "http://localhost",
   "@type": "vocab:EntryPoint",
-  "vocab:EntryPoint/systems": "http://localhost/systems"
+  "vocab:EntryPoint/systems": "http://localhost/systems",
+  "vocab:EntryPoint/sensors": "http://localhost/sensors"
 }
 ```
 
