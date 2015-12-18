@@ -44,7 +44,9 @@ The `hydra:ApiDocumentation` points to `vocab:Entrypoint` with `hydra:endpoint`.
 
 The user should be able to ...
 * get the list of systems
+* ... filter by geocoordinates
 * get the list of sensors
+* ... filter by geocoordinates
 * subscribe to observations from a particular system
 * ... sensor
 * query the last observation of a particular system
