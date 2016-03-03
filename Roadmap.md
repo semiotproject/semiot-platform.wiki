@@ -19,7 +19,7 @@ As a user I want to be able to:
 1. Upgrade OpenTSDB up to 2.2.0.
 1. Multiple configurations for a device driver.
 1. Upgrade Jena up to 3.0.0.
-1. Remove the connected/disconnected status from the Explorer.
+1. Remove the online/offline status from the Explorer.
 
 ## v1.1.x
 
@@ -28,3 +28,5 @@ As a user I want to be able to:
 1. Basic username/password access with two roles: admin and user.
     1. A user has only "read" access.
     1. A user doesn't have access to the configuration page.
+1. API to get device observations/events
+1. Support of devices with actuators
