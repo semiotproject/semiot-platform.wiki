@@ -1,0 +1,29 @@
+# Roadmap
+
+## v1.0.0
+
+As a user I want to be able to:
+
+1. ...see the list of devices managed by the platform.
+    1. ...see their status (offline or online)
+1. ...filter the list of devices by keywords found in their names.
+1. ...open a page of a particular device from the list and see more details about it.
+1. ...open a chart with historical observations of a device.
+1. ...load a driver for new type of devices and run it with the default settings.
+1. ...configure a driver, by ...
+    1. ...providing connection settings, e.g. a port where to listen the device's observations
+
+## v1.0.5
+
+1. An optional removal of all data (device metadata & observations) when a device driver is removed.
+1. Upgrade OpenTSDB up to 2.2.0.
+1. Multiple configurations for a device driver.
+1. Replace the connected/disconnected status to the status of last data collection.
+1. Upgrade Jena up to 3.0.0.
+
+## v1.1.x
+
+1. Permanent links for devices.
+1. Simple username/password access with two roles: admin and user.
+    1. A user has only "read" access.
+    1. A user doesn't have access to the configuration page.
