@@ -21,7 +21,7 @@ As a user I want to be able to:
 1. Upgrade Jena up to 3.0.0.
 1. Remove the online/offline status from the Explorer.
 
-## v1.1.x
+## v1.1.x (by May 30th)
 
 1. Replace the connected/disconnected status to the status of last data collection.
 1. Permanent links for devices.
@@ -30,3 +30,5 @@ As a user I want to be able to:
     1. A user doesn't have access to the configuration page.
 1. API to get device observations/events
 1. Support of devices with actuators
+    1. API to execute a command on an actuator
+    1. Ontology for describing actuators
