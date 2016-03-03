@@ -18,11 +18,12 @@ As a user I want to be able to:
 1. An optional removal of all data (device metadata & observations) when a device driver is removed.
 1. Upgrade OpenTSDB up to 2.2.0.
 1. Multiple configurations for a device driver.
-1. Replace the connected/disconnected status to the status of last data collection.
 1. Upgrade Jena up to 3.0.0.
+1. Remove the connected/disconnected status from the Explorer.
 
 ## v1.1.x
 
+1. Replace the connected/disconnected status to the status of last data collection.
 1. Permanent links for devices.
 1. Basic username/password access with two roles: admin and user.
     1. A user has only "read" access.
