@@ -1,7 +1,7 @@
 * Getting started
 * Architecture
-    * [[Driver-Configuration-Schema]]
-    * [[SemIoT-Platform-API]]
+    * [[Driver Configuration Schema]]
+    * [[SemIoT Platform API]]
 * Development
-    * [[How-to-prepare-release]]
+    * [[How to prepare release]]
     * [[Roadmap]]
