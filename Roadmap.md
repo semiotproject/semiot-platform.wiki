@@ -13,7 +13,7 @@ As a user I want to be able to:
 1. ...configure a driver, by ...
     1. ...providing connection settings, e.g. a port where to listen the device's observations
 
-## v1.0.5
+## [v1.0.5](https://github.com/semiotproject/semiot-platform/milestones/SemIoT%20Platform%201.0.5)
 
 1. An optional removal of all data (device metadata & observations) when a device driver is removed.
 1. Upgrade OpenTSDB up to 2.2.0.
@@ -24,6 +24,6 @@ As a user I want to be able to:
 ## v1.1.x
 
 1. Permanent links for devices.
-1. Simple username/password access with two roles: admin and user.
+1. Basic username/password access with two roles: admin and user.
     1. A user has only "read" access.
     1. A user doesn't have access to the configuration page.
