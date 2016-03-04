@@ -45,3 +45,4 @@ As a user I want to be able to:
     1. Catalog of existing drivers
     1. Basic keyword search over the drivers' names
 1. SemDesc for generating RDF descriptions
+    1. Change the logic of the instance description generation
