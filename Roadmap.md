@@ -34,6 +34,7 @@ As a user I want to be able to:
 1. Support of devices with actuators
     1. API to execute a command on an actuator
     1. Ontology for describing actuators
+    1. In device drivers
 1. Support dynamic states of a device, e.g. machine tool with fixed number of states
     1. API to change such states. _What's difference from actuators?_
     1. Descriptions of the states
