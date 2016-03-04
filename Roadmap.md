@@ -38,5 +38,5 @@ As a user I want to be able to:
 1. Support dynamic states of a device, e.g. machine tool with fixed number of states
     1. API to change such states. _What's difference from actuators?_
     1. Descriptions of the states
-1. Basic security of WAMP endpoint
+1. Basic access control of WAMP endpoint
     1. Integrated with the Platform's security mechanism
