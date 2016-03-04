@@ -40,3 +40,8 @@ As a user I want to be able to:
     1. Descriptions of the states
 1. Basic access control of WAMP endpoint
     1. Integrated with the Platform's security mechanism
+1. Driver Repository where to publish drivers
+    1. A web application
+    1. Catalog of existing drivers
+    1. Basic keyword search over the drivers' names
+1. SemDesc for generating RDF descriptions
