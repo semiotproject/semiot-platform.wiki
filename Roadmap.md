@@ -29,6 +29,8 @@ As a user I want to be able to:
     1. A user has only "read" access.
     1. A user doesn't have access to the configuration page.
 1. API to get device observations/events
+    1. Streaming data over WAMP
+    1. Select observations by datetime range
 1. Support of devices with actuators
     1. API to execute a command on an actuator
     1. Ontology for describing actuators
