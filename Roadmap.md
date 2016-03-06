@@ -38,7 +38,7 @@ As a user I want to be able to:
 1. Support dynamic states of a device, e.g. machine tool with fixed number of states
     1. API to change such states. _What's difference from actuators?_
     1. Descriptions of the states
-1. Basic access control of WAMP endpoint
+1. Basic access control for the WAMP endpoint
     1. Integrated with the Platform's security mechanism
 1. Driver Repository where to publish drivers
     1. A web application
@@ -46,3 +46,4 @@ As a user I want to be able to:
     1. Basic keyword search over the drivers' names
 1. SemDesc for generating RDF descriptions
     1. Change the logic of the instance description generation
+1. Allow a device driver to listen on any free port. Currently it's restricted by Docker.
