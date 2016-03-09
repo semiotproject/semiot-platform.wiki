@@ -19,6 +19,14 @@
         "ru.semiot.pollingInterval": {
             "@type": "xsd:integer",
             "rdfs:label": "The polling interval"
+        },
+        "ru.semiot.clientAppID": {
+            "@type": "xsd:string",
+            "rdfs:label": "Client application ID"
+        },
+        "ru.semiot.clientAppSecret": {
+            "@type": "xsd:string",
+            "rdfs:label": "Client application secret"
         }
     },
     "semiot:view": {
