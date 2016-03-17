@@ -7,7 +7,8 @@ On the instance page, you should fill in some fields - placeholders in result te
  * `location` - optional composite placeholder; if you devices are geographically-defined, fill this, for example, with `device.location`, and `device.location.latitude` with `device.location.longitude` will appear in template.
 
 Example of generated templates: 
-1. Device description template:
+
+Device description template:
 ```
 <${placeholder.prefix}/${placeholder.id}> a ssn:System, proto:Individual ;
     proto:hasPrototype <http://semdesc.semiot.ru/model/6dbe4612-39dd-48d4-9bb5-663218575561> ;
@@ -48,7 +49,8 @@ Example of generated templates:
     proto:hasPrototype <http://semdesc.semiot.ru/model/d7618cbd-4b32-459b-8cc1-7e0441bc6d3c> ;
     dcterms:identifier "${placeholder.id}-http://semdesc.semiot.ru/model/d7618cbd-4b32-459b-8cc1-7e0441bc6d3c"^^xsd:string .
 ```
-2. Observation template:
+
+Observation template:
 ```
 <http://semdesc.semiot.ru/model/046b0181-bb31-4bd7-8f77-4314a4978114-${placeholder.id}-${placeholder.timestamp}> a ssn:Observation ;
     ssn:observedProperty <http://qudt.org/vocab/quantity#MicrobialFormation> ;
