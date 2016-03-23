@@ -21,10 +21,10 @@ As a user I want to be able to:
 1. Upgrade Jena up to 3.0.0.
 1. Remove the online/offline status from the Explorer.
 
-## v1.1.x (by May 30th)
+## v2.0 (by May 30th)
 
-1. Replace the connected/disconnected status to the status of last data collection.
-1. Permanent links for devices.
+1. ~~Replace the connected/disconnected status to the status of last data collection.~~
+1. Linked Data Interface
 1. Basic username/password access with two roles: admin and user.
     1. A user has only "read" access.
     1. A user doesn't have access to the configuration page.
@@ -44,6 +44,6 @@ As a user I want to be able to:
     1. A web application
     1. Catalog of existing drivers
     1. Basic keyword search over the drivers' names
-1. SemDesc for generating RDF descriptions
-    1. Change the logic of the instance description generation
+1. ~~SemDesc for generating RDF descriptions~~ initial viable version is available on http://semdesc.semiot.ru
+    1. ~~Change the logic of the instance description generation~~
 1. Allow a device driver to listen on any free port. Currently it's restricted by Docker.
