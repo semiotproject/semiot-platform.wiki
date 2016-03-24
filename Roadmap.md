@@ -21,7 +21,7 @@ As a user I want to be able to:
 1. Upgrade Jena up to 3.0.0.
 1. Remove the online/offline status from the Explorer.
 
-## v2.0 (by May 30th)
+## v1.1.x (by May 30th)
 
 1. ~~Replace the connected/disconnected status to the status of last data collection.~~
 1. Linked Data Interface
