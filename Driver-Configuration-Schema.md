@@ -39,12 +39,12 @@
 }
 ```
 ```
-ru.semiot.area.1.geoRadius
-ru.semiot.area.1.geoMidpoint.latitude
-ru.semiot.area.1.geoMidpoint.longitude
+1.ru.semiot.area.geoRadius
+1.ru.semiot.area.geoMidpoint.latitude
+1.ru.semiot.area.geoMidpoint.longitude
 
-ru.semiot.area.1.1.latitude
-ru.semiot.area.1.1.longitude
-ru.semiot.area.1.2.latitude
-ru.semiot.area.1.2.longitude
+1.ru.semiot.area.1.latitude
+1.ru.semiot.area.1.longitude
+1.ru.semiot.area.2.latitude
+1.ru.semiot.area.2.longitude
 ```
