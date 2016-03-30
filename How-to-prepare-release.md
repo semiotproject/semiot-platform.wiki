@@ -1,5 +1,3 @@
-# How to prepare release
-
 Docker Hub (http://hub.docker.com) is used to distribute the releases of SemIoT Platform, the simulators and the device drivers.
 
 ## Preparing the source code
