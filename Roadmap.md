@@ -1,6 +1,6 @@
 # Roadmap
 
-## v1.1.x (by May 30th)
+## Future plans (by May 30th)
 
 1. Linked Data Interface
 1. Support of devices with actuators
