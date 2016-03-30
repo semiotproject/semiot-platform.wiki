@@ -1,4 +1,5 @@
 * Getting started
+    * [[Installation]]
 * Architecture
     * [[Driver Configuration Schema]]
     * [[SemIoT Platform API]]
