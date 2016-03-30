@@ -32,5 +32,8 @@ Command:
 ## Queries
 
 ```
-CREATE KEYSPACE semiot WITH replication = {'class': 'SimpleStrategy', 'replication_factor': 1} ;
+CREATE KEYSPACE semiot WITH replication = {
+  'class': 'SimpleStrategy', 
+  'replication_factor': 1
+} ;
 ```
