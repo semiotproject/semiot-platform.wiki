@@ -26,5 +26,5 @@ Command:
   * XSD Date Time when command was performed
   * URI of the command type
   * Parameters:
-    * URI of the parameter type
+    * URI of the parameter (semiot:forParameter)
     * Value of the parameter
