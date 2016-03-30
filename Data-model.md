@@ -28,3 +28,9 @@ Command:
   * Parameters:
     * URI of the parameter (semiot:forParameter)
     * Value of the parameter
+
+## Queries
+
+```
+CREATE KEYSPACE semiot WITH replication = {'class': 'SimpleStrategy', 'replication_factor': 1} ;
+```
