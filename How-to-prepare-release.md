@@ -8,6 +8,8 @@ Docker Hub (http://hub.docker.com) is used to distribute the releases of SemIoT 
 
 ## Preparing the Docker images
 
+### Locally
+
 If you want to build the images on your local machine, then you should do the following steps:
 
 1. Locally switch to the created tag
@@ -16,6 +18,9 @@ If you want to build the images on your local machine, then you should do the fo
     ```
     docker push semiot/semiot-directory-service:v1.0.0
     ```
+
+### With Jenkins CI server
+
 If you want to use the CI server, then do the following steps for each job which produces a required image:
 
 1. go to an appropriate job page,
