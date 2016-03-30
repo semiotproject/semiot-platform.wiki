@@ -1,20 +1,19 @@
 ## Future plans (by May 30th)
 
-1. Linked Data Interface
+1. Linked Data Interface [#133](https://github.com/semiotproject/semiot-platform/issues/133)
 1. Support of devices with actuators
     1. API to execute a command on an actuator
     1. Ontology for describing actuators
     1. In device drivers
-1. Support dynamic states of a device, e.g. machine tool with fixed number of states
-    1. API to change such states. _What's difference from actuators?_
-    1. Descriptions of the states
-1. Basic access control for the WAMP endpoint
+1. Basic access control for the WAMP endpoint [#144](https://github.com/semiotproject/semiot-platform/issues/144)
     1. Integrated with the Platform's security mechanism
+    1. Any authorized client has access to all topics
+1. Allow a device driver to listen on any free port. Currently it's restricted by Docker.
+1. [Material design](https://en.wikipedia.org/wiki/Material_Design) for the Explorer and the Configuration pages
 1. Driver Repository where to publish drivers
     1. A web application
     1. Catalog of existing drivers
     1. Basic keyword search over the drivers' names
-1. Allow a device driver to listen on any free port. Currently it's restricted by Docker.
 
 ## [v1.0.5](https://github.com/semiotproject/semiot-platform/milestones/SemIoT%20Platform%201.0.5)
 
