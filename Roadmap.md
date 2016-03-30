@@ -1,5 +1,3 @@
-# Roadmap
-
 ## Future plans (by May 30th)
 
 1. Linked Data Interface
