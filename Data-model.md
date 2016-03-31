@@ -14,7 +14,7 @@ This page describeds the data model of the database which stores device events (
 ### Observations
 
 Observation:
-  * URI of the sensor (ssn:observedBy)
+  * ID of the sensor (extracted from ssn:observedBy)
   * XSD Date Time (ssn:observationResultTime)
   * URI of the observed property (ssn:observedProperty)
   * URI of the feature of interest (ssn:featureOfInterest)
