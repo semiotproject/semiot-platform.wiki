@@ -49,7 +49,8 @@ CREATE TABLE IF NOT EXISTS observation (
   feature_of_property text,
   observation_value text,
   PRIMARY KEY ((system_id,sensor_id),event_time)
-);
+)
+WITH CLUSTERING ORDER BY (event_time DESC);
 ```
 
 ### Commands
