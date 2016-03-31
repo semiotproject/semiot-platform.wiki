@@ -52,9 +52,18 @@ CREATE TABLE observation (
 
 ### Commands
 ```
+CREATE TYPE semiot.command_parameter (
+  for_parameter text,
+  value text
+);
+```
+
+```
 CREATE TABLE command (
   system_id text,
   event_time timestamp,
-  ...
+  command_type text,
+  command_parameters set<frozen semiot.command_parameter>,
+  PRIMARY KEY(system_id, event_time)
 );
 ```
