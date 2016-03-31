@@ -2,8 +2,8 @@ This page describeds the data model of the database which stores device events (
 
 ## Expected queries
 
-* Get last observation by system id
-* Get last observation by sensor id
+* Get last observations by system id
+* Get last observations by sensor id
 * Get observations by system id and the start and end date time
 * Get observations by sensor id and the start and end date time
 * Get last command performed by a device with the given system id
@@ -15,6 +15,7 @@ This page describeds the data model of the database which stores device events (
 
 Observation:
   * ID of the sensor (extracted from ssn:observedBy)
+  * ID of the system (extracted from the topic name)
   * XSD Date Time (ssn:observationResultTime)
   * URI of the observed property (ssn:observedProperty)
   * URI of the feature of interest (ssn:featureOfInterest)
@@ -42,11 +43,12 @@ CREATE KEYSPACE IF NOT EXISTS semiot WITH replication = {
 ```
 CREATE TABLE IF NOT EXISTS observation (
   sensor_id text,
+  system_id text,
   event_time timestamp,
   property text,
   feature_of_property text,
   observation_value text,
-  PRIMARY KEY (sensor_id,event_time)
+  PRIMARY KEY ((system_id,sensor_id),event_time)
 );
 ```
 
