@@ -18,6 +18,7 @@ Observation:
   * XSD Date Time (ssn:observationResultTime)
   * URI of the observed property (ssn:observedProperty)
   * URI of the feature of interest (ssn:featureOfInterest)
+  * Observation value
 
 ### Commands
 
@@ -36,4 +37,24 @@ CREATE KEYSPACE semiot WITH replication = {
   'class': 'SimpleStrategy', 
   'replication_factor': 1
 } ;
+```
+### Observations
+```
+CREATE TABLE observation (
+  sensor_id text,
+  event_time timestamp,
+  property text,
+  feature_of_property text,
+  observation_value text,
+  PRIMARY KEY (sensor_id,event_time)
+);
+```
+
+### Commands
+```
+CREATE TABLE command (
+  system_id text,
+  event_time timestamp,
+  ...
+);
 ```
