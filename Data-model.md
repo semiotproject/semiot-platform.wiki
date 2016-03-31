@@ -33,14 +33,14 @@ Command:
 ## Queries
 
 ```
-CREATE KEYSPACE semiot WITH replication = {
+CREATE KEYSPACE IF NOT EXISTS semiot WITH replication = {
   'class': 'SimpleStrategy', 
   'replication_factor': 1
 } ;
 ```
 ### Observations
 ```
-CREATE TABLE observation (
+CREATE TABLE IF NOT EXISTS observation (
   sensor_id text,
   event_time timestamp,
   property text,
