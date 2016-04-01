@@ -46,7 +46,7 @@ CREATE TABLE IF NOT EXISTS observation (
   system_id text,
   event_time timestamp,
   property text,
-  feature_of_property text,
+  feature_of_interest text,
   observation_value text,
   PRIMARY KEY ((system_id,sensor_id),event_time)
 )
