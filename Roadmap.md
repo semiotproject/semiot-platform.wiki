@@ -18,7 +18,7 @@
 ## [v1.0.6](https://github.com/semiotproject/semiot-platform/milestones/SemIoT%20Platform%201.0.6)
 
 1. Linked Data Interface [#133](https://github.com/semiotproject/semiot-platform/issues/133)
-1. [Material design](https://en.wikipedia.org/wiki/Material_Design) for the Explorer and the Configuration pages
+1. [Material design](https://en.wikipedia.org/wiki/Material_Design) for the Explorer and the Configuration pages [#146](https://github.com/semiotproject/semiot-platform/issues/146)
 1. Basic access control for the WAMP endpoint [#144](https://github.com/semiotproject/semiot-platform/issues/144)
     1. Integrated with the Platform's security mechanism
     1. Any authorized client has access to all topics
