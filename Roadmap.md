@@ -14,6 +14,8 @@
     1. Ontology for describing actuators
     1. In device drivers
 1. Migrate the Explorer to use the REST API instead of the direct access to internal resources
+1. Move the Fuseki out of the Device Proxy Service image to a separate one
+1. Research a possibility to minimize the size of the images
 
 ## [v1.0.6](https://github.com/semiotproject/semiot-platform/milestones/SemIoT%20Platform%201.0.6)
 
@@ -22,8 +24,8 @@
 1. Basic access control for the WAMP endpoint [#144](https://github.com/semiotproject/semiot-platform/issues/144)
     1. Integrated with the Platform's security mechanism
     1. Any authorized client has access to all topics
-1. Replace OpenTSDB by Apache Cassandra 3.3
-1. Implement driver for Mercury 270
+1. Replace OpenTSDB by Apache Cassandra 3.3 [#147](https://github.com/semiotproject/semiot-platform/issues/147)
+1. Implement driver for Mercury 270 [#148](https://github.com/semiotproject/semiot-platform/issues/148)
 
 ## [v1.0.5](https://github.com/semiotproject/semiot-platform/milestones/SemIoT%20Platform%201.0.5)
 
