@@ -55,14 +55,14 @@ WITH CLUSTERING ORDER BY (event_time DESC);
 
 ### Commands
 ```
-CREATE TYPE command_parameter (
+CREATE TYPE IF NOT EXISTS command_parameter (
   for_parameter text,
   value text
 );
 ```
 
 ```
-CREATE TABLE command (
+CREATE TABLE IF NOT EXISTS command (
   system_id text,
   event_time timestamp,
   command_type text,
