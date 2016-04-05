@@ -62,10 +62,19 @@ CREATE TYPE IF NOT EXISTS command_parameter (
 ```
 
 ```
+CREATE TYPE IF NOT EXISTS command_property (
+  property text,
+  value text,
+  datatype text
+);
+```
+
+```
 CREATE TABLE IF NOT EXISTS command (
   system_id text,
   event_time timestamp,
   command_type text,
+  command_properties list<frozen <command_property>>,
   command_parameters list<frozen <command_parameter>>,
   PRIMARY KEY(system_id, event_time)
 );
