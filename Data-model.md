@@ -66,7 +66,7 @@ CREATE TABLE IF NOT EXISTS command (
   system_id text,
   event_time timestamp,
   command_type text,
-  command_parameters list<frozen command_parameter>,
+  command_parameters list<frozen <command_parameter>>,
   PRIMARY KEY(system_id, event_time)
 );
 ```
