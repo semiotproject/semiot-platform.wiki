@@ -4,8 +4,8 @@ This page describeds the data model of the database which stores device events (
 
 * Get last observations by system id
 * Get observations by system id and the start and end date time
-* Get last actuation performed by a device with the given system id
-* Get actuations performed by a device with the given system id and filtered by the start and end date time
+* Get last command results performed by a device with the given system id
+* Get command results performed by a device with the given system id and filtered by the start and end date time
 
 ## Things to store
 
@@ -19,9 +19,9 @@ Observation:
   * URI of the feature of interest (ssn:featureOfInterest)
   * Observation value
 
-### Actuations & Commands
+### Commands & Command Results
 
-Actuation:
+Command Result:
   * System ID
   * XSD Date Time when command was performed
   * value:
@@ -55,7 +55,7 @@ CREATE TABLE IF NOT EXISTS observation (
 WITH CLUSTERING ORDER BY (event_time DESC);
 ```
 
-### Actuations & Commands
+### Commands & Command Results
 ```
 CREATE TYPE IF NOT EXISTS command_parameter (
   for_parameter text,
@@ -70,7 +70,7 @@ CREATE TYPE IF NOT EXISTS command_property (
 );
 ```
 ```
-CREATE TABLE IF NOT EXISTS actuation (
+CREATE TABLE IF NOT EXISTS commandresult (
   system_id text,
   event_time timestamp,
   command_type text,
