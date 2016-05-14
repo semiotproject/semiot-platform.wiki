@@ -72,11 +72,12 @@ CREATE TYPE IF NOT EXISTS command_property (
 ```
 CREATE TABLE IF NOT EXISTS commandresult (
   system_id text,
+  process_id text,
   event_time timestamp,
   command_type text,
   command_properties list<frozen <command_property>>,
   command_parameters list<frozen <command_parameter>>,
-  PRIMARY KEY(system_id, event_time)
+  PRIMARY KEY((system_id, process_id), event_time)
 )
 WITH CLUSTERING ORDER BY (event_time DESC);
 ```
