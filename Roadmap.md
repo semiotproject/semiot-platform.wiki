@@ -5,17 +5,17 @@
     1. A web application
     1. Catalog of existing drivers
     1. Basic keyword search over the drivers' names
-1. Support of the actuators in the Explorer
 
 ## v1.0.7
 
-1. Support of devices with actuators
+1. Support of devices with processes and commands
     1. API to execute a command on an actuator
     1. Ontology for describing actuators
     1. In device drivers
-1. Migrate the Explorer to use the REST API instead of the direct access to internal resources
+    1. In Explorer
 1. Move the Fuseki out of the Device Proxy Service image to a separate one
 1. Research a possibility to minimize the size of the images
+1. HTTPS/WSS enabled by default
 
 ## [v1.0.6](https://github.com/semiotproject/semiot-platform/milestones/SemIoT%20Platform%201.0.6)
 
@@ -26,6 +26,7 @@
     1. Any authorized client has access to all topics
 1. Replace OpenTSDB by Apache Cassandra 3.3 [#147](https://github.com/semiotproject/semiot-platform/issues/147)
 1. Implement driver for Mercury 270 [#148](https://github.com/semiotproject/semiot-platform/issues/148)
+1. Migrate the Explorer to use the REST API instead of the direct access to internal resources
 
 ## [v1.0.5](https://github.com/semiotproject/semiot-platform/milestones/SemIoT%20Platform%201.0.5)
 
