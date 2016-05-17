@@ -1,16 +1,18 @@
 ## Future plans (by May 30th)
 
 1. Allow a device driver to listen on any free port. Currently it's restricted by Docker.
-1. Driver Repository where to publish drivers
-    1. A web application
-    1. Catalog of existing drivers
-    1. Basic keyword search over the drivers' names
+1. SemIoT Device SDK (only for ESP8266 based devices in the initial release)
+  1. CoAP library with the subscriptions support
+  1. Description of configuration parameters with JSON-LD
+1. Mobile app to configure devices using SemIoT Device SDK
+1. Simulators to test scalability of the platform
+1. Fixing performance bottlenecks
 
-## v1.0.7
+## v0.1.0-rc.7
 
 1. Support of devices with processes and commands
-    1. API to execute a command on an actuator
-    1. Ontology for describing actuators
+    1. API to execute a command on a device
+    1. Ontology for describing processes, commands and etc.
     1. In device drivers
     1. In Explorer
 1. Move the Fuseki out of the Device Proxy Service image to a separate one
