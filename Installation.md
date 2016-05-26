@@ -16,3 +16,11 @@ If you want to see the logs of the containers then run:
 ```
 sudo docker-compose logs
 ```
+
+#### For developers
+
+##### Linix
+Run next command from project root:
+```
+./bin.sh clean-deploy
+```
