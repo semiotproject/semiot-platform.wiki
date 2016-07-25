@@ -9,7 +9,7 @@ _(sorted by priority)_
 1. API to discover labels for RDF resources
 1. Multilingual UI for the Platform (Russian, English)
 1. Update the device metadata. I.e. add/remove triples about a given device
-1. Change the way the platform is configured. The configuration should be done through a single file (.properties) at startup time.
+1. [#213](https://github.com/semiotproject/semiot-platform/issues/213) Change the way the platform is configured. The configuration should be done through a single file (.properties) at startup time.
 1. Allow a device driver to listen on any free port. Currently it's restricted by Docker
 
 ## v0.1.0-rc.7
