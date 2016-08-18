@@ -5,7 +5,13 @@ Then you're ready to pull the images from Docker Hub (it takes several minutes):
 ```
 sudo docker-compose pull
 ```
-
+If any of the properties you want to change, then you need add file config.properties to directory /semiot-platform. Example config.properties:
+```
+services.wamp.login=FDSsadsrS
+services.wamp.password=fds343cdsb2
+semiot.platform.domain=https://demo.semiot.ru
+services.triplestore.url=http://winghouse.semiot.ru:3030/blazegraph/sparql
+```
 Start up the containers:
 
 ```
