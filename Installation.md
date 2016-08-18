@@ -5,7 +5,7 @@ Then you're ready to pull the images from Docker Hub (it takes several minutes):
 ```
 sudo docker-compose pull
 ```
-If any of the properties you want to change, then you need add file config.properties to directory /semiot-platform. Example config.properties:
+If you want to change any of the properties, then you need add file config.properties to directory /semiot-platform. Example config.properties:
 ```
 services.wamp.login=FDSsadsrS
 services.wamp.password=fds343cdsb2
