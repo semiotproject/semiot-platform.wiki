@@ -25,7 +25,7 @@ sudo docker-compose logs
 
 #### For developers
 
-##### Linix
+##### Linux
 Run next command from project root:
 ```
 ./bin.sh clean-deploy
