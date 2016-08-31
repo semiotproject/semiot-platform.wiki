@@ -5,7 +5,7 @@ Then you're ready to pull the images from Docker Hub (it takes several minutes):
 ```
 sudo docker-compose pull
 ```
-If you want to change the default configuration, then you should add `config.properties` file at `/semiot-platform` folder. The default configuration is the following:
+If you want to change the default configuration, then you should add `config.properties` file at `/semiot-platform` folder. The default configuration is the following (all the properties are optional):
 ```
 semiot.platform.domain=https://localhost
 services.wamp.login=FDSsadsrS
